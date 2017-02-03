@@ -1,4 +1,4 @@
-This document goes along with #1
+This document goes along with [#1](https://github.com/haxpor/fkit/issues/1)
 
 It goes like this
 
